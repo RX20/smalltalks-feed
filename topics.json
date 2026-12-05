@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T21:48:24.497Z",
+  "topics": [
+    {
+      "id": "4a343fc28252",
+      "opener": "Looks like we are in for a properly soggy day in New York tomorrow with temperatures sticking around the sixties.",
+      "followUpQuestion": "Do you have any fun indoor plans to dodge the wet weather?",
+      "whyItMatters": "Weather shifts significantly impact daily routines and commute plans.",
+      "mode": "both",
+      "categoryTags": [
+        "weather",
+        "new york"
+      ],
+      "keywords": [
+        "rain",
+        "forecast",
+        "temperature",
+        "new york",
+        "tomorrow",
+        "storm"
+      ],
+      "sourceName": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/",
+      "publishedAt": "2026-12-05T21:45:12.517Z"
+    },
+    {
+      "id": "3664139b08c6",
+      "opener": "Did you see that regional planners are looking to drop eighty million dollars into local road and bridge work over the next few years?",
+      "followUpQuestion": "Which intersection or commute route around here do you think desperately needs that kind of upgrade first?",
+      "whyItMatters": "Infrastructure spending directly impacts daily commutes and regional economic growth.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "infrastructure",
+        "local news",
+        "transportation"
+      ],
+      "keywords": [
+        "macog",
+        "funding",
+        "roads",
+        "bridges",
+        "elkhart",
+        "commute",
+        "transportation"
+      ],
+      "sourceName": "Elkharttruth.com",
+      "sourceUrl": "https://www.elkharttruth.com/news/macog-mulls-80m-in-federal-funding-requests-for-road-projects/article_dfc29b79-a675-52f5-ba20-00d290a6d532.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "fb826f4cc983",
+      "opener": "Did you see that new BMW electric sedan is clearing 468 miles on a single charge?",
+      "followUpQuestion": "Do you think range anxiety is finally becoming a thing of the past for road trips?",
+      "whyItMatters": "It marks a massive leap in EV efficiency that beats out current major competitors.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "electric vehicles",
+        "automotive",
+        "technology"
+      ],
+      "keywords": [
+        "bmw",
+        "electric sedan",
+        "range test",
+        "epa",
+        "battery",
+        "efficiency",
+        "tesla"
+      ],
+      "sourceName": "Notebookcheck",
+      "sourceUrl": "https://www.notebookcheck.net/BMW-i3-50-xDrive-reaches-468-miles-in-EPA-range-test.1469096.0.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "6e3b40b5bd56",
+      "opener": "Have you been keeping up with that drama series The Better Woman? That love triangle twist is getting so messy.",
+      "followUpQuestion": "Do you usually get hooked on soap opera plot twists, or do you prefer reality TV?",
+      "whyItMatters": "It is a great way to bond over guilty-pleasure television and wild plotlines.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "tv shows",
+        "drama"
+      ],
+      "keywords": [
+        "the better woman",
+        "soap opera",
+        "derek ramsay",
+        "andrea torres",
+        "tv drama",
+        "affair",
+        "gma network"
+      ],
+      "sourceName": "Gma",
+      "sourceUrl": "https://www.gmanetwork.com/entertainment/videos/the-better-woman-episode-33-part-23/332090",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "e58e042eeff1",
+      "opener": "I just read about a hidden type of cholesterol most standard blood tests completely miss.",
+      "followUpQuestion": "Have you ever heard of Lp(a) or gotten your specific particle levels checked?",
+      "whyItMatters": "It sheds light on a silent heart risk factor that many people are completely unaware of.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "health",
+        "wellness",
+        "science"
+      ],
+      "keywords": [
+        "cholesterol",
+        "heart disease",
+        "health",
+        "blood test",
+        "wellness",
+        "medical"
+      ],
+      "sourceName": "Times Colonist",
+      "sourceUrl": "https://www.timescolonist.com/life/your-good-health-higher-dose-of-cholesterol-drug-warranted-13086235",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "03f760164646",
+      "opener": "It is wild how Nick Saban is still mentoring Kirby Smart behind the scenes, even while retired.",
+      "followUpQuestion": "Do you think Saban can ever truly step away from college football, or will he always be pulling strings?",
+      "whyItMatters": "It highlights the ongoing influence of college football coaching legends on current powerhouse programs.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "college football",
+        "sec"
+      ],
+      "keywords": [
+        "nick saban",
+        "kirby smart",
+        "georgia",
+        "alabama",
+        "sec championship",
+        "football",
+        "coaching"
+      ],
+      "sourceName": "Yahoo! News",
+      "sourceUrl": "https://sports.yahoo.com/college-football/articles/alabama-nick-saban-called-georgia-094500349.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "c5b3ea93217d",
+      "opener": "I just read about this new modeling framework that helps figure out energy losses in alternative solar cell materials.",
+      "followUpQuestion": "Do you think we'll ever see these earth-abundant materials actually replace traditional silicon panels on rooftops?",
+      "whyItMatters": "It highlights the ongoing material science race to make solar energy cheaper and more sustainable.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "technology",
+        "energy"
+      ],
+      "keywords": [
+        "solar cells",
+        "renewable energy",
+        "materials science",
+        "photovoltaics",
+        "cztsse"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80d2lwYWc0alJYYzFzNUx6TnMtZGh3UXdXdGxBZUFLVVhoQlY0RXRDQ1JiZlY2VTNwbWpDd2kxS1QxQVdVbnJRcFgzSjNhQWhOV0Q4d0lTM3JWUTMwSlR3VktZdVc?oc=5",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "c95c55f4b561",
+      "opener": "Did you see that lawmakers are still fighting over legalizing raw milk sales here in Rhode Island?",
+      "followUpQuestion": "Would you ever actually buy unpasteurized milk, or do you prefer to stick with what is already in the grocery store?",
+      "whyItMatters": "It touches on food safety laws, local agriculture, and consumer choice.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "food",
+        "law",
+        "local news"
+      ],
+      "keywords": [
+        "raw milk",
+        "rhode island",
+        "agriculture",
+        "food safety",
+        "legislation",
+        "dairy"
+      ],
+      "sourceName": "The Westerly Sun",
+      "sourceUrl": "https://www.thewesterlysun.com/news/local-advocates-seek-to-overturn-prohibition-on-raw-milk-sales/article_b5bae37a-2855-4de3-a168-8309d87e6ac1.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "8fafe2d01aa3",
+      "opener": "I saw a great Oscar Wilde quote about how experience is just the name people give to their mistakes.",
+      "followUpQuestion": "Do you think we actually learn more from our biggest blunders than from our successes?",
+      "whyItMatters": "It sparks a fun debate about personal growth and the value of messing up.",
+      "mode": "both",
+      "categoryTags": [
+        "entertainment",
+        "literature",
+        "philosophy",
+        "humor"
+      ],
+      "keywords": [
+        "oscar wilde",
+        "mistakes",
+        "experience",
+        "learning",
+        "literature",
+        "quotes",
+        "growth"
+      ],
+      "sourceName": "The List",
+      "sourceUrl": "https://www.thelist.com/2334540/quote-of-the-day-oscar-wilde-experience-is-the-name/",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "ee058251a97a",
+      "opener": "Did you see that wild video from Bengaluru where a YouTuber ended up getting arrested after tussling with the cops at a bank?",
+      "followUpQuestion": "Do you think people just act out for clout online these days, or was there something more to that chaos?",
+      "whyItMatters": "It highlights the crazy intersection of social media influencers, viral outrage, and real-world police encounters.",
+      "mode": "social",
+      "categoryTags": [
+        "viral",
+        "news",
+        "bengaluru",
+        "social media"
+      ],
+      "keywords": [
+        "bengaluru",
+        "youtuber",
+        "arrest",
+        "police",
+        "viral video",
+        "bank"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPX2t1RTNla3FPVWkyRmxlOTlkalNUM2FGRmtQazRoNWFxWVFNUzIwXy10RXpSdlVTdE16Njh0Y25ZaVkxRkoyS0tXc3dwdlBabVQ1SXhNZDFmbmpvMmFrU296XzZMcy1hMkdDUXN2Qm04M0d0LXgxUFhqR0dVekVTM0YySUNXZ2xQMGlHSUVrZWdtZzN6a2tYcm0zQXAxbGF5SWcxM1RpRkdvckNLTFJJQmZtMWgwM1Z5QkxPU2h3Ym5sWWFOenhWWUhWaHhVRXU2RGpsd1dXM1BBOFlWanJHbVpUYU9IYkpabjRGc0gzbGZ4eWtMakF6MnBiZmNWSWUyai1NT1h2c0FfTml1?oc=5",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "d89cafbec166",
+      "opener": "Nick Wright is already making big claims about Travis Kelce's next move.",
+      "followUpQuestion": "Do you think Kelce is going to hang up his helmet soon or keep playing?",
+      "whyItMatters": "It touches on the future of one of the NFL's biggest active legends.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "nfl",
+        "football"
+      ],
+      "keywords": [
+        "travis kelce",
+        "nick wright",
+        "kansas city chiefs",
+        "tight end",
+        "retirement",
+        "super bowl",
+        "nfl"
+      ],
+      "sourceName": "Yahoo! News",
+      "sourceUrl": "https://sports.yahoo.com/nfl/articles/nick-wright-travis-kelce-prediction-094500602.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "1202d78af4ae",
+      "opener": "Nepal is putting billions in projects up for grabs at their infrastructure summit, though the real test will be if anyone actually breaks ground.",
+      "followUpQuestion": "Do you think big investment summits usually lead to real development, or are they mostly just for show?",
+      "whyItMatters": "It highlights the ongoing challenge between making financial promises and actually delivering large-scale infrastructure.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "infrastructure",
+        "nepal",
+        "investment"
+      ],
+      "keywords": [
+        "nepal",
+        "summit",
+        "infrastructure",
+        "investment",
+        "projects",
+        "development",
+        "financing"
+      ],
+      "sourceName": "My Republica",
+      "sourceUrl": "https://myrepublica.nagariknetwork.com/news/infrastructure-summit-faces-test-of-turning-pledges-into-projects-26-88.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "40d44093c1be",
+      "opener": "The Magic Valley Chorale is putting on their Christmas Tapestry concert next week.",
+      "followUpQuestion": "Are you planning to check out any holiday concerts or live music this season?",
+      "whyItMatters": "Local holiday performances are a great way to get into the festive spirit and support community arts.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "music",
+        "holidays",
+        "community"
+      ],
+      "keywords": [
+        "chorale",
+        "concert",
+        "christmas",
+        "holiday",
+        "music",
+        "twin falls",
+        "performance"
+      ],
+      "sourceName": "Magic Valley",
+      "sourceUrl": "https://magicvalley.com/news/local/article_5726bed7-802d-4fe7-a9d5-7656c00b7504.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "fe395f5b2efb",
+      "opener": "Did you catch what is happening with Sara Duterte's impeachment trial in the Philippines? The prosecution claims her own defense testimony actually helped their case.",
+      "followUpQuestion": "Do you think politicians defending themselves live usually helps or hurts their public image?",
+      "whyItMatters": "It highlights the high-stakes and unpredictable nature of political trials.",
+      "mode": "work",
+      "categoryTags": [
+        "viral",
+        "politics",
+        "world news",
+        "legal"
+      ],
+      "keywords": [
+        "sara duterte",
+        "impeachment",
+        "prosecution",
+        "testimony",
+        "philippines",
+        "politics",
+        "trial"
+      ],
+      "sourceName": "Inquirer",
+      "sourceUrl": "https://cebudailynews.inquirer.net/791338/sara-dutertes-testimony-bolsters-prosecutions-case-luistro-says",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "d1d2f95032c2",
+      "opener": "It is wild to think about Gunner Stockton stepping back into the SEC Championship stadium after getting thrown into that absolute fire as a backup two years ago.",
+      "followUpQuestion": "Do you think a high-pressure debut like that usually breaks a young quarterback or makes them mentally tougher for the long haul?",
+      "whyItMatters": "It highlights how sudden opportunities can completely alter an athlete's career trajectory.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "college football",
+        "sec championship"
+      ],
+      "keywords": [
+        "gunner stockton",
+        "georgia bulldogs",
+        "quarterback",
+        "sec",
+        "football",
+        "atlanta"
+      ],
+      "sourceName": "Yahoo! News",
+      "sourceUrl": "https://sports.yahoo.com/college-football/articles/gunner-stockton-returns-stage-changed-094500901.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "8db00e80432b",
+      "opener": "Did you see OpenAI is changing how they measure their money before going public?",
+      "followUpQuestion": "Do you think shifting to time-discounted revenue is a smart move for an IPO?",
+      "whyItMatters": "It signals a major shift in tech valuations as top startups transition from chasing pure growth to proving actual profitability.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "tech",
+        "finance"
+      ],
+      "keywords": [
+        "openai",
+        "ipo",
+        "revenue",
+        "greg brockman",
+        "finance",
+        "startups",
+        "business"
+      ],
+      "sourceName": "Headtopics",
+      "sourceUrl": "https://us.headtopics.com/news/openai-shifts-focus-to-time-discounted-revenue-ahead-of-ipo-90473261",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "f6f910505a7a",
+      "opener": "Did you see that piece arguing America might be losing its edge in attracting global talent?",
+      "followUpQuestion": "Do you think top innovators are really starting to look elsewhere for opportunities?",
+      "whyItMatters": "It touches on the future of global tech leadership and immigration.",
+      "mode": "work",
+      "categoryTags": [
+        "entertainment",
+        "tech",
+        "economy",
+        "global talent"
+      ],
+      "keywords": [
+        "jensen huang",
+        "nvidia",
+        "immigration",
+        "talent",
+        "tech industry",
+        "united states"
+      ],
+      "sourceName": "The Herald-dispatch",
+      "sourceUrl": "https://www.herald-dispatch.com/opinion/llewellyn-king-worlds-best-and-brainiest-no-longer-flee-to-us/article_88743ca0-705b-41dc-94ea-51af729c5f41.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "ad353d313dd7",
+      "opener": "Did you catch Nirmala Sitharaman's recent interview talking about South India's temple history and religious coexistence?",
+      "followUpQuestion": "What do you think is the best way for politicians to address religious history without stirring up controversy?",
+      "whyItMatters": "It touches on sensitive cultural discussions happening around religious coexistence and political commentary.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "politics",
+        "culture",
+        "religion"
+      ],
+      "keywords": [
+        "nirmala sitharaman",
+        "hinduism",
+        "islam",
+        "deepam row",
+        "religious coexistence",
+        "interview"
+      ],
+      "sourceName": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/india/hinduism-is-much-older-than-islam-we-welcomed-them-to-live-with-us-nirmala-sitharaman-on-deepam-row-14096708.html",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "cee0fb870e57",
+      "opener": "Did you see that Sri Lanka cricket has a brand new women's white-ball captain with Harshitha Samarawickrama stepping into the role?",
+      "followUpQuestion": "Do you think leadership changes right before a series usually help a team reset or just create more instability?",
+      "whyItMatters": "It marks a major leadership transition for international women's cricket.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "cricket",
+        "sri lanka"
+      ],
+      "keywords": [
+        "cricket",
+        "captain",
+        "sri lanka",
+        "harshitha samarawickrama",
+        "chamari athapaththu",
+        "sports",
+        "women's cricket"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN21vWXljWXlXR2F6UEdybjdsa2FhV1NvRHNDY3V1dFByUUdMdWdHX3hkSVoxT0dQSnZIRU91Sy0wTzhUZmxzS29FbmcyRno2SjBXZjhJUWxSSkI2MTY4SE1ZblB3SmwzRF8zZ1BHX3V2VjE1UUdzem5FeG9YMF9ycFZ3ZkJ0WENjdHRKMXBjcWxzaktiMm1hYmdWRnh1THRTZXIxdmlfUzlhM3NlTXVUc1hkc3lkNEZo?oc=5",
+      "publishedAt": "2026-12-05T09:45:00.000Z"
+    },
+    {
+      "id": "a8827cf4ef3f",
+      "opener": "I saw they are finally pushing to finish that JNTU to Raidurg transit stretch by early 2027.",
+      "followUpQuestion": "Do you think a new bus rapid transit lane will actually put a dent in that awful peak-hour commute?",
+      "whyItMatters": "Infrastructure updates directly impact daily stress and commute times for thousands of local workers.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "transit",
+        "infrastructure",
+        "commute"
+      ],
+      "keywords": [
+        "cyberabad",
+        "traffic",
+        "brts",
+        "jntu",
+        "raidurg",
+        "transit",
+        "commute"
+      ],
+      "sourceName": "Telangana Today",
+      "sourceUrl": "https://telanganatoday.com/cmc-targets-january-jntu-raidurg-brts-opening",
+      "publishedAt": "2026-12-05T09:44:03.000Z"
+    },
+    {
+      "id": "d5ce3d5b9e3b",
+      "opener": "Did you see that researchers used computer simulations to turn regular packaging plastic into battery material atom by atom?",
+      "followUpQuestion": "If we could turn all our trash into battery components, what other everyday items do you think we should repurpose?",
+      "whyItMatters": "It connects everyday plastic waste directly to the future of sustainable energy technology.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "technology",
+        "environment"
+      ],
+      "keywords": [
+        "plastic",
+        "batteries",
+        "carbon",
+        "science",
+        "simulation",
+        "recycling",
+        "sodium"
+      ],
+      "sourceName": "Earth.com",
+      "sourceUrl": "https://www.earth.com/science/scientists-watched-a-packaging-plastic-become-battery-carbon-atom-by-atom-inside-a-computer/",
+      "publishedAt": "2026-12-05T09:44:00.000Z"
+    },
+    {
+      "id": "193da8e039c5",
+      "opener": "Did you see that Tamil Nadu is making up over forty percent of India's electronics exports now?",
+      "followUpQuestion": "Do you think more states will start shifting from basic assembly to high-value manufacturing?",
+      "whyItMatters": "It highlights a major shift in India's technology manufacturing sector and global supply chains.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "technology",
+        "manufacturing",
+        "exports"
+      ],
+      "keywords": [
+        "tamil nadu",
+        "electronics",
+        "exports",
+        "manufacturing",
+        "elcina",
+        "india",
+        "supply chain"
+      ],
+      "sourceName": "Industrial Economist",
+      "sourceUrl": "https://industrialeconomist.com/tn-looks-beyond-assembly-to-deepen-electronics-value-addition/",
+      "publishedAt": "2026-12-05T09:43:46.000Z"
+    },
+    {
+      "id": "4e84752a828f",
+      "opener": "I read about this wild virtual reality study where most people blindly followed a confused robot right into danger, even after watching it mess up.",
+      "followUpQuestion": "Do you think you would have trusted the robot or bailed out?",
+      "whyItMatters": "It highlights our tendency to blindly trust automation and authority figures, even when they make obvious mistakes.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "technology",
+        "psychology",
+        "ai"
+      ],
+      "keywords": [
+        "robot",
+        "virtual reality",
+        "automation",
+        "trust",
+        "experiment",
+        "ai"
+      ],
+      "sourceName": "Turlock Journal - Turlock Journal",
+      "sourceUrl": "https://www.turlockjournal.com/news/education/why-people-in-an-experiment-followed-flawed-robots-into-mortal-danger/",
+      "publishedAt": "2026-12-05T09:43:39.000Z"
+    },
+    {
+      "id": "23e7097717d1",
+      "opener": "NASA just dropped a massive archive of reprocessed satellite data tracking Earth's atmosphere over the entire mission.",
+      "followUpQuestion": "If you had access to global atmospheric data for any specific city or year, what would you want to look at?",
+      "whyItMatters": "It opens up deep insights into long-term climate patterns and air quality changes globally.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "earthdata",
+        "environment"
+      ],
+      "keywords": [
+        "nasa",
+        "satellite",
+        "atmosphere",
+        "climate",
+        "data",
+        "science"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXFMcG05MjN4cFpHUUNlZUVDcHQ1QzlOcTdtTFdDb1RRVG01VnJ5WXRJSE45clc0bWR1Wk5tZ2VmQ3dGekduNHFrUmtkUzNqTXNnemx3SkJkT0lJb3Vtb1RjbmR4eWstSUw2NE95bXlHMXlncmczQW1nV014eXlnOGJ0ZWJ0aDRHMGJZMERPTmpJckR6MkVIb0RObzJUTV9XODBVSF9FM3I1VkpObG9OVHBjR3RYeENUNFRtbUdOekFrRThzZkhJ?oc=5",
+      "publishedAt": "2026-12-05T09:43:21.000Z"
+    }
+  ]
+}
