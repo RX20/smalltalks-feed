@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T22:58:08.245Z",
+  "topics": [
+    {
+      "id": "4a343fc28252",
+      "opener": "Looks like we are finally getting a mild ten-degree day in the city tomorrow.",
+      "followUpQuestion": "Do you prefer getting out in the brisk air or staying indoors when it hovers around ten degrees?",
+      "whyItMatters": "It captures the subtle shift in daily comfort as local temperatures fluctuate.",
+      "mode": "both",
+      "categoryTags": [
+        "weather",
+        "new york"
+      ],
+      "keywords": [
+        "weather",
+        "new york",
+        "temperature",
+        "forecast",
+        "outdoor"
+      ],
+      "sourceName": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/",
+      "publishedAt": "2026-12-11T22:55:03.361Z"
+    },
+    {
+      "id": "7461496d47cc",
+      "opener": "I saw this local consultancy in Idaho Falls is now helping small business owners tie their estate plans directly into their succession strategies.",
+      "followUpQuestion": "Do you think most founders wait too long to figure out who takes over?",
+      "whyItMatters": "It touches on the tricky reality of protecting family assets while keeping a business running after the owner steps down.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "small business",
+        "estate planning",
+        "succession"
+      ],
+      "keywords": [
+        "business",
+        "succession",
+        "estate",
+        "planning",
+        "idaho",
+        "consulting",
+        "owners"
+      ],
+      "sourceName": "Financialcontent",
+      "sourceUrl": "https://www.financialcontent.com/article/marketersmedia-2026-12-11-idaho-falls-id-small-business-succession-and-estate-planning-services-announced",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "bb1d084e0616",
+      "opener": "Did you catch Slate's news quiz this week? I completely bombed the section on current events.",
+      "followUpQuestion": "Are you brave enough to take it and share your score?",
+      "whyItMatters": "It is a fun and competitive way to test how closely we are both paying attention to the news.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "trivia",
+        "news",
+        "quiz"
+      ],
+      "keywords": [
+        "slate",
+        "news quiz",
+        "trivia",
+        "current events",
+        "score",
+        "game",
+        "challenge"
+      ],
+      "sourceName": "Slate",
+      "sourceUrl": "https://slate.com/news-and-politics/2026/12/slate-news-quiz-sanctions-polymarket-german-elections.html?via=rss",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "0de6aa2cc4b1",
+      "opener": "Did you see that TV presenter opened up about dealing with lasting damage from past addiction struggles?",
+      "followUpQuestion": "Do you think public figures feel more pressure to hide those kinds of personal battles?",
+      "whyItMatters": "It highlights the ongoing personal costs of addiction and the complexity of healing in the public eye.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "celebrity news",
+        "mental health"
+      ],
+      "keywords": [
+        "addiction",
+        "television",
+        "recovery",
+        "celebrity",
+        "mental health",
+        "struggle"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkFIWkx1YXdnNHNwTGM2bkdqeE9TdnBBNWpoblpWRWMxdUFHMEY4RUFpbzh5NFJXdy1EZnhRbVQ3M2F1SjdFOFNVbXBybHh4TFFyNHhiYjJJSjkzZW9tdGx1aTJFUk9SbDdvMkZMZnViLXN3cnktVmdUV0hxcDJCOThWUF9yeDNYUHNSN0VVemlaWHlIeXd5Q0NTYXBvQUhMcFZ6V3ZzS1hKZWRUanBDNlJmcXRKcTQ?oc=5",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "f9529203c679",
+      "opener": "Did you catch who earned the top hockey player honors for the MCSSIHL this week?",
+      "followUpQuestion": "Do you usually follow local high school sports or just check the big matchups?",
+      "whyItMatters": "It highlights standout local athletic talent during the peak of winter sports season.",
+      "mode": "social",
+      "categoryTags": [
+        "viral",
+        "sports",
+        "hockey",
+        "local news"
+      ],
+      "keywords": [
+        "hockey",
+        "mcssihl",
+        "players of the week",
+        "high school sports",
+        "local athletes",
+        "winter sports"
+      ],
+      "sourceName": "Nj",
+      "sourceUrl": "https://www.nj.com/highschoolsports/2026/12/mcssihl-hockey-stars-of-the-week-nov-30-dec-9.html",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "61b0d81a7525",
+      "opener": "Did you see that crazy high school basketball stat where a guy scored his only point of the game on a buzzer-beating three to win by one?",
+      "followUpQuestion": "Have you ever witnessed or been part of a crazy last-second sports finish like that?",
+      "whyItMatters": "It highlights the ultimate dramatic moment in sports where a single shot can instantly make someone a local legend.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "basketball",
+        "history"
+      ],
+      "keywords": [
+        "basketball",
+        "buzzer-beater",
+        "high school sports",
+        "game winner",
+        "sports history",
+        "comeback"
+      ],
+      "sourceName": "Times News Online",
+      "sourceUrl": "https://www.tnonline.com/20261211/on-this-date-dec-11-1989/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "8d4bbdd5d95b",
+      "opener": "Did you see Türkiye just rolled out their own open-weight AI model named Bilge?",
+      "followUpQuestion": "Do you think more countries will start building their own national AI systems instead of relying on big tech?",
+      "whyItMatters": "It highlights the growing global trend toward technological sovereignty and independent AI development.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "ai",
+        "technology",
+        "global tech"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "llm",
+        "türkiye",
+        "bilge",
+        "open-weight",
+        "technology",
+        "software"
+      ],
+      "sourceName": "Daily Sabah",
+      "sourceUrl": "https://www.dailysabah.com/business/economy/turkiye-launches-homegrown-open-weight-ai-model",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "073d87d9aa29",
+      "opener": "Did you see that BioShock is officially coming back with both a full remake and a brand new game called Memento Mori?",
+      "followUpQuestion": "Are you excited to head back to Rapture, or do you think they should have left the series alone?",
+      "whyItMatters": "It marks the major return of a beloved gaming franchise after a long hiatus.",
+      "mode": "social",
+      "categoryTags": [
+        "tech",
+        "gaming",
+        "entertainment"
+      ],
+      "keywords": [
+        "bioshock",
+        "memento mori",
+        "2k games",
+        "remake",
+        "video games",
+        "shooter",
+        "gaming news"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ZE1saWxRSkM1ZVBFM2M5MXRaWGx5dHB1dG4teFp6Y09vdFlfc2FPQlA5V2wydndFSzYxSTA0REw2S2FUUkxMY0htSWgtOEV1b2pIbWtqZ0Z0TkxlOUZzbF95QVjSAWpBVV95cUxPY3BldDFjRDRUcnh0UjJUdmVWV1hmRHJSN25yOXhGOGlQeU9KOTBZSnlzREQzbXNhejBweXlINjNKaHFuMk5RX2JudDRZaUoyVDd2WGVuTGpmNXpuekpPb2hiNUF0YmIxLS13?oc=5",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "897b08ccc2e5",
+      "opener": "Did you see that Take That are finally getting the special BRIT Award honor in 2027?",
+      "followUpQuestion": "What is your absolute favorite track of theirs from back in the day?",
+      "whyItMatters": "It celebrates a major milestone for one of pop's most enduring boy bands.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "music",
+        "awards",
+        "pop"
+      ],
+      "keywords": [
+        "take that",
+        "brit awards",
+        "music awards",
+        "pop music",
+        "boy bands",
+        "entertainment"
+      ],
+      "sourceName": "Digital Spy",
+      "sourceUrl": "https://www.digitalspy.com/tv/a74673725/take-that-2027-brit-awards-honour/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "c6508d094859",
+      "opener": "Did you see who topped the passing yards in the West Jersey football stats this year?",
+      "followUpQuestion": "Did you follow any of those local high school teams this season?",
+      "whyItMatters": "It highlights local youth sports milestones and stand-out athletic talent.",
+      "mode": "social",
+      "categoryTags": [
+        "viral",
+        "sports",
+        "high school",
+        "football"
+      ],
+      "keywords": [
+        "west jersey",
+        "football",
+        "stats",
+        "leaders",
+        "season",
+        "high school"
+      ],
+      "sourceName": "Nj",
+      "sourceUrl": "https://www.nj.com/highschoolsports/2026/12/final-west-jersey-football-league-season-stats-leaders-for-2026-season.html",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "f4c9c3e97420",
+      "opener": "Man, watching the Eagles this season has been such a painful rollercoaster.",
+      "followUpQuestion": "Do you think they can fix that mess on defense, or is it a total rebuild?",
+      "whyItMatters": "It captures the heartbreak of a once-promising NFL season collapsing completely.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "nfl",
+        "football"
+      ],
+      "keywords": [
+        "eagles",
+        "philadelphia",
+        "defense",
+        "coaching",
+        "injuries",
+        "season",
+        "football"
+      ],
+      "sourceName": "Times News Online",
+      "sourceUrl": "https://www.tnonline.com/20261211/inside-the-huddle-eagles-hopes-gone/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "e204748fa63a",
+      "opener": "Can you believe the Kraft Group is actually the underdog in a local battle over a new data center?",
+      "followUpQuestion": "Do you think massive corporations are starting to lose their leverage when dealing with local zoning boards?",
+      "whyItMatters": "It highlights how local communities are increasingly pushing back against tech infrastructure giants regardless of who owns the land.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "real estate",
+        "local news"
+      ],
+      "keywords": [
+        "kraft group",
+        "data center",
+        "sutton",
+        "massachusetts",
+        "regulations",
+        "underdog"
+      ],
+      "sourceName": "Masslive",
+      "sourceUrl": "https://www.masslive.com/news/2026/12/in-role-reversal-multibillion-dollar-kraft-group-the-underdog-in-sutton-data-center-fight.html",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "6d621a29aaea",
+      "opener": "I saw they finally announced the release date for that ITV crime drama set in Norfolk.",
+      "followUpQuestion": "Are you a fan of British murder mystery series?",
+      "whyItMatters": "It is a major return for a hit television franchise that generates a lot of viewer speculation.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "television",
+        "crime drama"
+      ],
+      "keywords": [
+        "itv",
+        "unforgotten",
+        "crime",
+        "drama",
+        "norfolk",
+        "murder",
+        "mystery",
+        "television"
+      ],
+      "sourceName": "Edp24",
+      "sourceUrl": "https://www.edp24.co.uk/news/26809535.release-date-itvs-unforgotten-series-seven-revealed/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "21a58b85412d",
+      "opener": "Did you see that piece criticizing how some Supreme Court justices talk about firearms?",
+      "followUpQuestion": "Do you think judges need to be experts on technical details before ruling on complex topics like gun rights?",
+      "whyItMatters": "It touches on the ongoing debate about judicial expertise and constitutional rights.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "supreme court",
+        "law",
+        "politics"
+      ],
+      "keywords": [
+        "supreme court",
+        "guns",
+        "rights",
+        "judges",
+        "constitution",
+        "debate"
+      ],
+      "sourceName": "The North State Journal | Elevate The Conversation",
+      "sourceUrl": "https://nsjonline.com/article/2026/12/harsanyi-sotomayor-jackson-guns/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "2d17eb79ae71",
+      "opener": "Did you hear that F2 and F3 are finally ditching their old engines for ORECA next season?",
+      "followUpQuestion": "Do you think switching suppliers will actually fix all the reliability drama we've seen on race weekends?",
+      "whyItMatters": "Engine reliability directly impacts driver careers and makes for a much better racing spectacle.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "motorsport",
+        "formula 2",
+        "racing"
+      ],
+      "keywords": [
+        "oreca",
+        "mecachrome",
+        "formula 2",
+        "formula 3",
+        "engines",
+        "motorsport",
+        "reliability"
+      ],
+      "sourceName": "Autosport",
+      "sourceUrl": "https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "8a5c15c285b8",
+      "opener": "Did you see that bike-sharing company DonkeyRepublic is planning to jump to the main Nasdaq market?",
+      "followUpQuestion": "Do you think moving from a smaller exchange to the main board makes a big difference for growing companies?",
+      "whyItMatters": "It marks a major strategic financial milestone for a prominent European shared mobility business.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "finance",
+        "stocks",
+        "mobility"
+      ],
+      "keywords": [
+        "donkeyrepublic",
+        "nasdaq",
+        "copenhagen",
+        "uplisting",
+        "guidance",
+        "stock exchange",
+        "business"
+      ],
+      "sourceName": "Finanznachrichten.de",
+      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70364642-donkeyrepublic-holding-a-s-donkey-republic-announces-technical-adjustment-to-2026-guidance-following-decision-to-apply-for-uplisting-to-nasdaq-copenh-399.htm",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "24ccd26cb938",
+      "opener": "Karan Johar wrote this really touching birthday post about how producer Amritpal Bindra basically became family after his twins were born.",
+      "followUpQuestion": "Who are the friends in your life that feel more like family to you now?",
+      "whyItMatters": "It highlights how profound life milestones can reshape our closest friendships.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "celebrity",
+        "friendship",
+        "bollywood"
+      ],
+      "keywords": [
+        "karan johar",
+        "amritpal bindra",
+        "bollywood",
+        "friendship",
+        "producer",
+        "family",
+        "birthday"
+      ],
+      "sourceName": "Yes Punjab News",
+      "sourceUrl": "https://yespunjab.com/karan-johar-says-amritpal-bindra-became-family-after-birth-of-twins-yash-and-roohi/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "518ba798496d",
+      "opener": "Did you see that the police had to run a special crackdown on drivers during the school run in Fishguard?",
+      "followUpQuestion": "Do you think traffic gets chaotic enough around schools here that we need operations like that?",
+      "whyItMatters": "It touches on neighborhood safety and driver behavior during busy hours.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "local news",
+        "police",
+        "traffic"
+      ],
+      "keywords": [
+        "police operation",
+        "school run",
+        "drivers",
+        "traffic safety",
+        "fishguard",
+        "local news"
+      ],
+      "sourceName": "The Western Telegraph",
+      "sourceUrl": "https://www.westerntelegraph.co.uk/news/26809616.police-conduct-operation-near-fishguard-secondary-school/",
+      "publishedAt": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "id": "02608f136c97",
+      "opener": "Malaga is reportedly bringing in Diego Martínez as their new coach right after a major shakeup this week.",
+      "followUpQuestion": "Do you think a new manager can turn their season around?",
+      "whyItMatters": "It highlights the constant pressure and fast-paced changes in football management.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "soccer",
+        "malaga"
+      ],
+      "keywords": [
+        "diego martínez",
+        "malaga cf",
+        "coach",
+        "football",
+        "manager",
+        "javi gracia",
+        "fc barcelona"
+      ],
+      "sourceName": "Sur In English",
+      "sourceUrl": "https://www.surinenglish.com/sport/malagacf/diego-martinez-close-becoming-new-malaga-coach-20261211115242-nt.html",
+      "publishedAt": "2026-12-11T10:54:54.000Z"
+    },
+    {
+      "id": "acd4c9b967b7",
+      "opener": "Did you see all the buzz coming out of the big AI conference in Hong Kong?",
+      "followUpQuestion": "Do you think these massive tech summits actually drive real innovation, or are they mostly just for show?",
+      "whyItMatters": "It highlights where global AI strategy and cross-industry partnerships are heading next.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "artificial intelligence",
+        "tech conferences",
+        "innovation"
+      ],
+      "keywords": [
+        "ai",
+        "conference",
+        "hong kong",
+        "technology",
+        "trends",
+        "collaboration",
+        "industry"
+      ],
+      "sourceName": "Sloveniatimes",
+      "sourceUrl": "https://sloveniatimes.com/50316/2027-waic-hong-kong-global-ai-conference-explores-industry-trends-fosters-cross-boundary-collaboration",
+      "publishedAt": "2026-12-11T10:54:47.000Z"
+    },
+    {
+      "id": "f672d40c583d",
+      "opener": "I saw a breakdown of the classic spreadsheet traps that quietly ruin financial models without throwing a single error message.",
+      "followUpQuestion": "What is the worst formatting mistake you have ever seen someone sneak into a shared workbook?",
+      "whyItMatters": "Everyone working with data loses hours tracking down invisible spreadsheet errors.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "excel",
+        "data analysis",
+        "productivity"
+      ],
+      "keywords": [
+        "excel",
+        "spreadsheets",
+        "data hygiene",
+        "accounting",
+        "pivot tables",
+        "reports"
+      ],
+      "sourceName": "Dev Community",
+      "sourceUrl": "https://dev.to/ahmed_abdelraouf_web/five-excel-data-hygiene-problems-that-silently-break-every-analysis-997",
+      "publishedAt": "2026-12-11T10:54:45.000Z"
+    },
+    {
+      "id": "03afda97807a",
+      "opener": "Did you see that startup just raised nearly five million bucks to use AI software for catching flaws in 3D-printed military gear as it prints?",
+      "followUpQuestion": "Do you think 3D printing is finally ready to take over heavy-duty manufacturing?",
+      "whyItMatters": "It highlights how advanced quality control is transforming traditional defense manufacturing.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "technology",
+        "defense",
+        "manufacturing",
+        "startups"
+      ],
+      "keywords": [
+        "3d printing",
+        "defense parts",
+        "startup",
+        "software",
+        "quality control",
+        "manufacturing",
+        "funding"
+      ],
+      "sourceName": "The Defense Post",
+      "sourceUrl": "https://thedefensepost.com/2026/12/11/nexus-3d-printing-defect-detection/",
+      "publishedAt": "2026-12-11T10:53:43.000Z"
+    },
+    {
+      "id": "c8bee4b4f407",
+      "opener": "Did you see that pharmaceutical manufacturing is ramping up locally with Vesalius starting production of peptide APIs right here in New Jersey?",
+      "followUpQuestion": "Do you think we will see more biotech companies reshoring their production to the US soon?",
+      "whyItMatters": "It highlights shifting trends in pharmaceutical supply chains and local biotech manufacturing.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "biotech",
+        "manufacturing",
+        "pharmaceuticals"
+      ],
+      "keywords": [
+        "vesalius",
+        "peptide",
+        "apis",
+        "manufacturing",
+        "celularity",
+        "new jersey",
+        "biotech",
+        "pharmaceuticals"
+      ],
+      "sourceName": "Manufacturing Chemist",
+      "sourceUrl": "https://www.manufacturingchemist.com/vesalius-us-manufacturing-peptide-apis-celularity-bcp-157",
+      "publishedAt": "2026-12-11T10:53:00.000Z"
+    },
+    {
+      "id": "84ef49b57fe0",
+      "opener": "Did you see that Vietnam just ranked forty-third globally for innovation?",
+      "followUpQuestion": "Do you think government backing or private business is more crucial for driving that kind of tech growth?",
+      "whyItMatters": "It highlights shifting global tech hubs and emerging economic powerhouses in Southeast Asia.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "technology",
+        "global economy",
+        "innovation"
+      ],
+      "keywords": [
+        "vietnam",
+        "innovation",
+        "global innovation index",
+        "technology",
+        "economy",
+        "ai era"
+      ],
+      "sourceName": "Vietnam+",
+      "sourceUrl": "https://en.vietnamplus.vn/business-community-must-drive-innovation-pm-post357052.vnp",
+      "publishedAt": "2026-12-11T10:51:58.000Z"
+    }
+  ]
+}
