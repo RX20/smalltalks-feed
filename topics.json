@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T11:35:02.046Z",
+  "topics": [
+    {
+      "id": "4a343fc28252",
+      "opener": "Looks like we are in for a crisp, chilly day in the city tomorrow.",
+      "followUpQuestion": "Do you prefer getting out in this kind of brisk weather or staying bundled up inside?",
+      "whyItMatters": "Weather changes instantly impact our daily commute, mood, and weekend plans.",
+      "mode": "both",
+      "categoryTags": [
+        "weather",
+        "new york",
+        "forecast"
+      ],
+      "keywords": [
+        "new york",
+        "weather",
+        "forecast",
+        "temperature",
+        "cloudy",
+        "winter",
+        "climate"
+      ],
+      "sourceName": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/",
+      "publishedAt": "2026-12-19T11:31:36.905Z"
+    },
+    {
+      "id": "138fba152e30",
+      "opener": "Did you see that prediction for India's dairy market? It's supposed to hit ten trillion rupees in just a few years.",
+      "followUpQuestion": "Do you think protein-rich specialty dairy is going to completely take over local grocery shelves?",
+      "whyItMatters": "It highlights massive shifts in consumer health habits and massive agricultural market growth.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "food",
+        "trends"
+      ],
+      "keywords": [
+        "dairy",
+        "market",
+        "india",
+        "protein",
+        "business",
+        "growth"
+      ],
+      "sourceName": "Dairynews",
+      "sourceUrl": "https://dairynews.today/news/doodhvale_farms_ceo_india_s_value_added_dairy_market_forecast_at_10_0_trillion_by_2031_6356208.html",
+      "publishedAt": "2026-12-18T23:31:00.000Z"
+    },
+    {
+      "id": "28380d3780d5",
+      "opener": "I am already dreading how wrecked my sleep schedule is going to be with all these holiday events.",
+      "followUpQuestion": "Do you usually manage to keep a routine when visiting family, or does it all fall apart?",
+      "whyItMatters": "Holiday fatigue affects everyone, making shared rest strategies surprisingly relatable.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "health",
+        "lifestyle",
+        "holidays"
+      ],
+      "keywords": [
+        "sleep",
+        "holiday stress",
+        "bedtime routine",
+        "rest",
+        "fatigue",
+        "schedule"
+      ],
+      "sourceName": "Koat Action News Seven",
+      "sourceUrl": "https://www.koat.com/article/holiday-stress-sleep-tips/74747358",
+      "publishedAt": "2026-12-18T23:31:00.000Z"
+    },
+    {
+      "id": "0757be23e600",
+      "opener": "Did you see how the AIADMK is banking entirely on Perundurai and Ambasamudram for these byelections?",
+      "followUpQuestion": "Do you think relying on traditional strongholds is still enough to win local elections nowadays?",
+      "whyItMatters": "It highlights shifting political strategies in crucial regional races.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "politics",
+        "elections",
+        "india"
+      ],
+      "keywords": [
+        "aiadmk",
+        "perundurai",
+        "ambasamudram",
+        "byelections",
+        "politics",
+        "election strategy"
+      ],
+      "sourceName": "The Hindu",
+      "sourceUrl": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece",
+      "publishedAt": "2026-12-18T23:31:00.000Z"
+    },
+    {
+      "id": "7de14b39f891",
+      "opener": "Did you see that the Senate actually agreed on something? They just passed a brand new bill focused entirely on national park safety.",
+      "followUpQuestion": "Do you usually stick to the crowded trails when you visit parks, or do you prefer the remote backcountry?",
+      "whyItMatters": "It is a rare instance of unanimous bipartisan legislation that directly impacts popular outdoor recreation spots.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "travel",
+        "government",
+        "outdoors"
+      ],
+      "keywords": [
+        "national parks",
+        "senate",
+        "legislation",
+        "safety",
+        "barrasso",
+        "outdoors",
+        "travel"
+      ],
+      "sourceName": "Wyoming Tribune Eagle",
+      "sourceUrl": "https://www.wyomingnews.com/news/local_news/senate-unanimously-passes-barrasso-bill-to-improve-national-park-safety/article_c90abdf8-8d00-4204-8e0d-9b2b0538e520.html",
+      "publishedAt": "2026-12-18T23:31:00.000Z"
+    },
+    {
+      "id": "c914703bfe02",
+      "opener": "I just found a browser extension that blocks Google's AI summaries and brings back just the plain search links.",
+      "followUpQuestion": "Do you find those AI overviews actually helpful, or do they just get in the way?",
+      "whyItMatters": "It speaks to the growing fatigue with forced AI integration in everyday tools.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "technology",
+        "software",
+        "internet"
+      ],
+      "keywords": [
+        "google",
+        "ai",
+        "search",
+        "browser extension",
+        "privacy",
+        "tech news"
+      ],
+      "sourceName": "Digitaltrends",
+      "sourceUrl": "https://www.digitaltrends.com/computing/google-just-let-schools-avoid-ai-in-search-effs-free-extension-lets-you-do-the-same-on-mobile-and-desktop/",
+      "publishedAt": "2026-12-18T23:30:55.000Z"
+    },
+    {
+      "id": "91ef8cedc7df",
+      "opener": "Did you see that the SEC just tossed out some major equity market rules to shake things up?",
+      "followUpQuestion": "Do you think this rollback will actually spark more competition among trading platforms?",
+      "whyItMatters": "It marks a significant regulatory shift for modern financial markets and trading efficiency.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "finance",
+        "regulation",
+        "markets"
+      ],
+      "keywords": [
+        "sec",
+        "regulation nms",
+        "equity markets",
+        "trading",
+        "finance",
+        "compliance"
+      ],
+      "sourceName": "Blockchain News",
+      "sourceUrl": "https://blockchain.news/news/sec-rescinds-regulation-nms-rules-611-610e",
+      "publishedAt": "2026-12-18T23:30:55.000Z"
+    },
+    {
+      "id": "ca2433c16bb5",
+      "opener": "Did you see that wild rescue on U.S. 441 in Lady Lake where an elderly driver had to be cut out of her Lexus?",
+      "followUpQuestion": "Do you think older drivers should be required to take regular road tests?",
+      "whyItMatters": "It touches on the ongoing debate around elderly driver safety and licensing.",
+      "mode": "social",
+      "categoryTags": [
+        "viral",
+        "accidents",
+        "traffic",
+        "local news"
+      ],
+      "keywords": [
+        "crash",
+        "rescue",
+        "lexus",
+        "lady lake",
+        "highway 441",
+        "elderly drivers"
+      ],
+      "sourceName": "Villages-news.com",
+      "sourceUrl": "https://www.villages-news.com/2026/12/18/83-year-old-woman-extricated-from-lexus-after-suffering-critical-injuries-in-crash/",
+      "publishedAt": "2026-12-18T23:30:54.000Z"
+    },
+    {
+      "id": "95bb93ddc0b4",
+      "opener": "I just saw that trade between Norway and Kyrgyzstan ticked up this year.",
+      "followUpQuestion": "Do you usually follow economic shifts in smaller emerging markets like that?",
+      "whyItMatters": "It highlights unexpected global trade growth and shifting international business partnerships.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "economy",
+        "global trade"
+      ],
+      "keywords": [
+        "norway",
+        "kyrgyzstan",
+        "trade",
+        "economy",
+        "exports",
+        "international"
+      ],
+      "sourceName": "Menafn",
+      "sourceUrl": "https://menafn.com/1112140073/Kyrgyzstan-Norway-Trade-Turnover-Rises-74-To-162M-In-Jan-Sept",
+      "publishedAt": "2026-12-18T23:30:51.000Z"
+    },
+    {
+      "id": "44e0d15f72b6",
+      "opener": "Karnataka just cleared out all those board and corporation heads who hit the two-year mark.",
+      "followUpQuestion": "Do you think having strict term limits like that is a good way to keep government leadership fresh?",
+      "whyItMatters": "It highlights big political shuffles and leadership changes in state administration.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "politics",
+        "government",
+        "leadership"
+      ],
+      "keywords": [
+        "karnataka",
+        "government",
+        "board heads",
+        "corporation",
+        "shivakumar",
+        "term limits",
+        "politics"
+      ],
+      "sourceName": "Deccan Herald",
+      "sourceUrl": "https://www.deccanherald.com/india/karnataka/karnataka-government-orders-removal-of-board-and-corporation-heads-after-two-year-term-4260009",
+      "publishedAt": "2026-12-18T23:30:50.000Z"
+    },
+    {
+      "id": "e4cd7590cf6f",
+      "opener": "Can you imagine staying at the exact same county job for a quarter of a century?",
+      "followUpQuestion": "What is the longest you have ever stayed at one company or organization?",
+      "whyItMatters": "It is rare to see such long-term dedication in local public service today.",
+      "mode": "work",
+      "categoryTags": [
+        "sports",
+        "career",
+        "local government",
+        "retirement"
+      ],
+      "keywords": [
+        "community services",
+        "director",
+        "retirement",
+        "cattaraugus county",
+        "public service",
+        "career"
+      ],
+      "sourceName": "Olean Times Herald",
+      "sourceUrl": "https://www.oleantimesherald.com/2026/12/18/community-services-director-retires-25-years-cattaraugus-county/?ta_paidstory=",
+      "publishedAt": "2026-12-18T23:30:49.000Z"
+    },
+    {
+      "id": "09c92ce539c4",
+      "opener": "I saw this massive collection of parenting memes today, and honestly, some of them are just too accurate for anyone trying to survive the week with toddlers.",
+      "followUpQuestion": "Have you seen any funny parenting memes lately that hit way too close to home?",
+      "whyItMatters": "Sharing the chaotic humor of raising kids helps build instant camaraderie and lighthearted relief among adults.",
+      "mode": "both",
+      "categoryTags": [
+        "entertainment",
+        "humor",
+        "parenting",
+        "memes"
+      ],
+      "keywords": [
+        "parenting",
+        "memes",
+        "kids",
+        "adulting",
+        "humor",
+        "family",
+        "relatable"
+      ],
+      "sourceName": "Bored Panda",
+      "sourceUrl": "https://www.boredpanda.com/relatable-parenting-memes/",
+      "publishedAt": "2026-12-18T23:30:45.000Z"
+    },
+    {
+      "id": "37ed3c4e976a",
+      "opener": "Did you see that whistleblower report claiming the FAA is actually making flights riskier by rushing to adopt AI tools?",
+      "followUpQuestion": "Do you trust artificial intelligence being used for critical safety systems like air traffic control?",
+      "whyItMatters": "It touches on the growing public anxiety around automation and safety in high-stakes industries.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "aviation",
+        "ai"
+      ],
+      "keywords": [
+        "faa",
+        "whistleblower",
+        "artificial intelligence",
+        "aviation safety",
+        "tech risks",
+        "automation"
+      ],
+      "sourceName": "Gizmodo",
+      "sourceUrl": "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394",
+      "publishedAt": "2026-12-18T23:30:44.000Z"
+    },
+    {
+      "id": "c25038ca8e43",
+      "opener": "I just fell down a rabbit hole reading about these insane family arguments that sound completely fake.",
+      "followUpQuestion": "What is the most ridiculous drama you have ever heard about within a family?",
+      "whyItMatters": "Everyone has a wild family story, making it a great icebreaker for funny and unbelievable shared experiences.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "family",
+        "humor"
+      ],
+      "keywords": [
+        "family drama",
+        "soap opera",
+        "arguments",
+        "funny stories",
+        "relatives",
+        "bizarre"
+      ],
+      "sourceName": "Bored Panda",
+      "sourceUrl": "https://www.boredpanda.com/family-drama-stories-screenshots/",
+      "publishedAt": "2026-12-18T23:30:44.000Z"
+    },
+    {
+      "id": "3e467c50a05f",
+      "opener": "Did you see that Allspring Income Opportunities Fund just announced its latest monthly dividend payout of just over five cents a share?",
+      "followUpQuestion": "Do you usually keep track of closed-end funds for steady income, or do you prefer growth stocks?",
+      "whyItMatters": "It highlights current income-generating trends in closed-end funds for retail and institutional investors.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "finance",
+        "dividends",
+        "investing"
+      ],
+      "keywords": [
+        "dividends",
+        "allspring",
+        "income",
+        "fund",
+        "stocks",
+        "investing",
+        "shares"
+      ],
+      "sourceName": "Markets Daily",
+      "sourceUrl": "https://www.themarketsdaily.com/2026/12/18/wells-fargo-advantage-funds-allspring-income-opportunities-fund-nyseamericanead-declares-monthly-dividend-of-0-05.html",
+      "publishedAt": "2026-12-18T23:30:42.000Z"
+    },
+    {
+      "id": "3905f868b990",
+      "opener": "Did you see that Nvidia actually checked in with U.S. security officials before the CEO headed back?",
+      "followUpQuestion": "Why do you think national security is getting so involved in tech leadership decisions now?",
+      "whyItMatters": "It highlights the growing intersection between tech giants and geopolitical security.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "business",
+        "security"
+      ],
+      "keywords": [
+        "nvidia",
+        "ceo",
+        "security",
+        "geopolitics",
+        "chips",
+        "government"
+      ],
+      "sourceName": "Investing Us",
+      "sourceUrl": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
+      "publishedAt": "2026-12-18T23:30:37.000Z"
+    },
+    {
+      "id": "d106f94327b6",
+      "opener": "Did you see that NBC actually reversed their decision to mute a Christopher Columbus line in Frosty the Snowman after people complained?",
+      "followUpQuestion": "Do you think networks should leave old holiday cartoons totally untouched, or is editing minor lines no big deal?",
+      "whyItMatters": "It touches on the ongoing debate over altering classic holiday media and how networks respond to viewer backlash.",
+      "mode": "both",
+      "categoryTags": [
+        "entertainment",
+        "television",
+        "pop culture"
+      ],
+      "keywords": [
+        "frosty the snowman",
+        "nbc",
+        "christopher columbus",
+        "holiday special",
+        "censorship",
+        "classic tv"
+      ],
+      "sourceName": "Brietbart",
+      "sourceUrl": "https://www.breitbart.com/the-media/2026/12/18/watch-nbc-backs-down-after-cancelling-christopher-columbus-frosty-snowman/",
+      "publishedAt": "2026-12-18T23:30:30.000Z"
+    },
+    {
+      "id": "d909aac54839",
+      "opener": "Did you see that a top Google DeepMind researcher just quit because he thinks AI development is moving dangerously fast?",
+      "followUpQuestion": "Do you think tech companies are actually rushing things too much right now?",
+      "whyItMatters": "It highlights growing internal concerns among top scientists about the unchecked speed of artificial intelligence advancement.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "artificial intelligence",
+        "tech industry",
+        "ethics"
+      ],
+      "keywords": [
+        "ai",
+        "google",
+        "deepmind",
+        "researcher",
+        "resignation",
+        "safety",
+        "tech ethics"
+      ],
+      "sourceName": "Menafn",
+      "sourceUrl": "https://menafn.com/1112140070/AI-Going-Too-Fast-Says-Google-Researcher-Neel-Nanda-After-Resigning",
+      "publishedAt": "2026-12-18T23:30:22.000Z"
+    },
+    {
+      "id": "979625c443e9",
+      "opener": "I saw someone programmed their smart home to actually explain its heating decisions out loud, which sounds equal parts helpful and slightly passive-aggressive.",
+      "followUpQuestion": "If your appliances could talk back and justify themselves, what would yours complain about first?",
+      "whyItMatters": "It highlights the funny reality of trying to make our living spaces smarter than they actually are.",
+      "mode": "social",
+      "categoryTags": [
+        "tech",
+        "smarthome",
+        "gadgets"
+      ],
+      "keywords": [
+        "smart home",
+        "heating",
+        "automation",
+        "technology",
+        "appliances",
+        "iot"
+      ],
+      "sourceName": "How To Geek",
+      "sourceUrl": "https://www.howtogeek.com/i-made-my-smart-home-explain-why-the-heating-is-on/",
+      "publishedAt": "2026-12-18T23:30:14.000Z"
+    },
+    {
+      "id": "12a74fde1322",
+      "opener": "Did you see that wild study about how the recent Super El Nino caused a massive spike in carbon dioxide?",
+      "followUpQuestion": "Do you think extreme weather events like that are going to start accelerating climate change much faster than we expected?",
+      "whyItMatters": "It connects climate phenomena directly to sudden leaps in atmospheric carbon.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "climate",
+        "environment"
+      ],
+      "keywords": [
+        "el nino",
+        "carbon dioxide",
+        "co2",
+        "climate change",
+        "atmosphere",
+        "fires",
+        "nature"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLS1VZTZEdm9YOWV0TUpzaUlMcl9lTmVSOVNPMUM4bzF0Rk5yWHNxaThoUW0xR1pVVmRqYVBOczRNVm5WRmlWTEtnZEpHSkVsWGVwVXdEUVVIZFpjSEJuZUh3N1VEUHAzWlhpLTRySU90SEhQZXRURzBfQ09mcEx0RUFscHdiOFZNcG5VTUFlNmFheGFuQXdrcTVRSGxYa0o0bnhz?oc=5",
+      "publishedAt": "2026-12-18T23:30:10.000Z"
+    },
+    {
+      "id": "64034260b772",
+      "opener": "Did you happen to check your horoscope this morning to see what the day has in store?",
+      "followUpQuestion": "Do you usually put any stock in what your sign is supposed to be doing, or is it just for fun?",
+      "whyItMatters": "It is a lighthearted way to compare daily routines and see if anyone actually relates to their astrological forecasts.",
+      "mode": "social",
+      "categoryTags": [
+        "science",
+        "astrology",
+        "horoscope",
+        "lifestyle"
+      ],
+      "keywords": [
+        "horoscope",
+        "zodiac",
+        "astrology",
+        "fortune",
+        "personality",
+        "predictions"
+      ],
+      "sourceName": "Times Now News",
+      "sourceUrl": "https://www.timesnownews.com/astrology/horoscope-today-astrological-predictions-for-december-19-2026-for-all-zodiac-signs-article-156694476",
+      "publishedAt": "2026-12-18T23:30:00.000Z"
+    },
+    {
+      "id": "1c408334eccc",
+      "opener": "Did you see that engineering student from Wales who just won a top prize for designing a totally revamped pocket fire starter?",
+      "followUpQuestion": "What is the most clever gadget or tool you have bought recently?",
+      "whyItMatters": "It highlights practical, real-world design ingenuity from young creators.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "innovation",
+        "design",
+        "technology",
+        "awards"
+      ],
+      "keywords": [
+        "welsh student",
+        "innovation award",
+        "fire starter",
+        "technology projects",
+        "design",
+        "gadget",
+        "young creators"
+      ],
+      "sourceName": "Southwalesargus Co Uk",
+      "sourceUrl": "https://www.southwalesargus.co.uk/news/26830733.wales-young-innovators-recognised-annual-design-awards/",
+      "publishedAt": "2026-12-18T23:30:00.000Z"
+    },
+    {
+      "id": "67fd1a29a97a",
+      "opener": "NASA just dropped a new blueprint for a permanent moon base where four astronauts could actually live.",
+      "followUpQuestion": "Would you ever volunteer to spend a few months living and working on the moon?",
+      "whyItMatters": "It marks a major shift from brief lunar visits to long-term human habitation in space.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "space",
+        "nasa",
+        "moon"
+      ],
+      "keywords": [
+        "nasa",
+        "moon base",
+        "space exploration",
+        "astronauts",
+        "lunar mission",
+        "space news"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tRm0tcVhCYjhuMFdsOEVpSDM3RHJLZU5INno2OW1rLU9HWWlpTV9QWmwwakoyOGo0ZXo2RjYyMGdfbGtHWENKNDJpMFc1R05Ec0Fid0UwVFF1RWt3Zm9YUWlEQXBRdVFCMW9xSGVxdjBNc0ZlVk8yQXVZbHo?oc=5",
+      "publishedAt": "2026-12-18T23:29:11.000Z"
+    }
+  ]
+}
