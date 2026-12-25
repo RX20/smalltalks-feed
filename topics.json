@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T19:40:13.444Z",
+  "topics": [
+    {
+      "id": "4a343fc28252",
+      "opener": "Looks like tomorrow in the city is going to be pretty damp and chilly.",
+      "followUpQuestion": "Do you have to commute in the rain tomorrow, or can you stay inside?",
+      "whyItMatters": "A wet and cold forecast affects daily travel plans and weekend preparation.",
+      "mode": "both",
+      "categoryTags": [
+        "weather",
+        "new york"
+      ],
+      "keywords": [
+        "rain",
+        "forecast",
+        "temperature",
+        "new york",
+        "commuting",
+        "weather"
+      ],
+      "sourceName": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/",
+      "publishedAt": "2026-12-25T19:36:46.990Z"
+    },
+    {
+      "id": "9e789beba80d",
+      "opener": "Did you see that wild tanker crash off the coast of South Korea? It sounds like a total mess with that bunker fuel spill near Jindo.",
+      "followUpQuestion": "How do you think companies should be penalized when spills like that happen?",
+      "whyItMatters": "Environmental disasters and maritime safety are major global concerns that spark strong debates on regulation and ecology.",
+      "mode": "social",
+      "categoryTags": [
+        "viral",
+        "environment",
+        "news",
+        "accidents"
+      ],
+      "keywords": [
+        "tankers",
+        "south korea",
+        "oil spill",
+        "jindo",
+        "collision",
+        "bunker fuel"
+      ],
+      "sourceName": "The Star",
+      "sourceUrl": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/two-tankers-collide-off-south-koreas-southwestern-coast-causing-oil-spill",
+      "publishedAt": "2026-12-25T07:36:00.000Z"
+    },
+    {
+      "id": "629854de3eeb",
+      "opener": "Did you see that Azerbaijan just became the top cigarette supplier to Georgia?",
+      "followUpQuestion": "Why do you think tobacco imports are shifting so much between those two countries right now?",
+      "whyItMatters": "It highlights shifting trade dynamics and economic partnerships within the Caucasus region.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "trade",
+        "economics"
+      ],
+      "keywords": [
+        "azerbaijan",
+        "georgia",
+        "cigarette",
+        "supplier",
+        "exports",
+        "tobacco",
+        "market",
+        "trade"
+      ],
+      "sourceName": "Azernews",
+      "sourceUrl": "https://www.azernews.az/business/269873.html",
+      "publishedAt": "2026-12-25T07:36:00.000Z"
+    },
+    {
+      "id": "7af5a1b9764a",
+      "opener": "I was reading about Pakistan celebrating Jinnah's 150th birth anniversary and how the law minister is pushing youth to really focus on constitutional rights.",
+      "followUpQuestion": "Do you think historic figures' visions actually resonate with the younger generation today?",
+      "whyItMatters": "It connects historical milestones with modern civic engagement and youth leadership.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "history",
+        "politics",
+        "youth",
+        "society"
+      ],
+      "keywords": [
+        "jinnah",
+        "constitution",
+        "equality",
+        "justice",
+        "youth",
+        "rights",
+        "anniversary"
+      ],
+      "sourceName": "Urdupoint",
+      "sourceUrl": "https://www.urdupoint.com/en/pakistan/quaids-vision-of-constitutionalism-rule-of-2320159.html",
+      "publishedAt": "2026-12-25T07:36:00.000Z"
+    },
+    {
+      "id": "eb158427a546",
+      "opener": "I saw that the heads of the Iranian and Russian central banks just met up in Moscow to figure out tighter financial ties.",
+      "followUpQuestion": "Do you think closer economic alliances between those countries are going to shift global trade much?",
+      "whyItMatters": "It highlights shifting international financial alignments and strategies to bypass traditional western banking systems.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "banking",
+        "economy",
+        "global trade"
+      ],
+      "keywords": [
+        "iran",
+        "russia",
+        "central bank",
+        "banking cooperation",
+        "moscow",
+        "economy",
+        "trade"
+      ],
+      "sourceName": "Tehran Times",
+      "sourceUrl": "https://www.tehrantimes.com/news/533426/Iranian-Russian-central-bank-governors-discuss-ways-to-expand",
+      "publishedAt": "2026-12-25T07:35:56.000Z"
+    },
+    {
+      "id": "c8abd087f0e1",
+      "opener": "I saw Iran played a surprisingly central role in shaping that new international anti-money laundering framework for tech-based financial crimes.",
+      "followUpQuestion": "Do you think international groups can actually make a dent in crypto-related financial crimes?",
+      "whyItMatters": "It bridges complex global finance regulation with modern tech security trends.",
+      "mode": "work",
+      "categoryTags": [
+        "viral",
+        "finance",
+        "global affairs",
+        "cybercrime"
+      ],
+      "keywords": [
+        "iran",
+        "money laundering",
+        "financial crime",
+        "eurasian group",
+        "technology",
+        "compliance"
+      ],
+      "sourceName": "Tehran Times",
+      "sourceUrl": "https://www.tehrantimes.com/news/533427/Eurasian-group-annual-report-highlights-Iran-s-anti-money-laundering",
+      "publishedAt": "2026-12-25T07:35:56.000Z"
+    },
+    {
+      "id": "b7cdc5e1f90f",
+      "opener": "Did you see that wild report from Osun State where the Army had to deny shooting a passenger at a checkpoint?",
+      "followUpQuestion": "How do you think social media rumors spiral out of control so fast?",
+      "whyItMatters": "It highlights how quickly unverified claims spread online before the facts come out.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "news",
+        "military"
+      ],
+      "keywords": [
+        "army",
+        "osun",
+        "checkpoint",
+        "rumors",
+        "social media",
+        "nigeria"
+      ],
+      "sourceName": "New Mail Nigeria",
+      "sourceUrl": "https://newmail-ng.com/army-dismisses-claims-troops-shot-dead-female-passenger-in-osun/",
+      "publishedAt": "2026-12-25T07:35:55.000Z"
+    },
+    {
+      "id": "80822f07fa6f",
+      "opener": "Did you see how bad things are getting for Manchester United right now? Crazy to think they are actually fighting relegation instead of titles.",
+      "followUpQuestion": "Do you think a team with that much pressure can mentally bounce back, or are they just spiraling?",
+      "whyItMatters": "It highlights how psychological pressure completely shifts when a powerhouse team starts fighting to avoid relegation.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "soccer",
+        "psychology"
+      ],
+      "keywords": [
+        "manchester united",
+        "premier league",
+        "relegation",
+        "sports psychology",
+        "mauricio pochettino",
+        "arsenal"
+      ],
+      "sourceName": "Nation Television Kenya",
+      "sourceUrl": "https://ntvkenya.co.ke/news/from-chasing-trophies-to-fearing-the-drop-man-utd-face-mental-battle/",
+      "publishedAt": "2026-12-25T07:35:51.000Z"
+    },
+    {
+      "id": "79e342d93050",
+      "opener": "Are you planning to check out that new HBO Harry Potter series, or do you think the original movies are untouchable?",
+      "followUpQuestion": "How do you feel about them rebooting the whole thing so soon?",
+      "whyItMatters": "Adapting such a massive cultural phenomenon always sparks passionate debates among fans.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "tv shows",
+        "books"
+      ],
+      "keywords": [
+        "harry potter",
+        "hbo",
+        "series",
+        "adaptation",
+        "jk rowling",
+        "tv reboot"
+      ],
+      "sourceName": "Mirror",
+      "sourceUrl": "https://www.mirror.co.uk/tv/tv-news/harry-potter-series-cast-plot-37960436",
+      "publishedAt": "2026-12-25T07:35:50.000Z"
+    },
+    {
+      "id": "e705fb10d45b",
+      "opener": "Did you see that Azerbaijan is partnering with European valuers to overhaul their property appraisal standards?",
+      "followUpQuestion": "Do you think adopting international standards usually makes a big difference for foreign investment?",
+      "whyItMatters": "It highlights how emerging markets are modernizing their financial and property sectors to gain global trust.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "real estate",
+        "global markets"
+      ],
+      "keywords": [
+        "azerbaijan",
+        "valuation",
+        "tegova",
+        "transparency",
+        "appraisers",
+        "standards",
+        "investment"
+      ],
+      "sourceName": "Report.az",
+      "sourceUrl": "https://report.az/en/infrastructure/oruj-co-op-with-tegova-to-boost-transparency-in-azerbaijan-s-valuation-sector",
+      "publishedAt": "2026-12-25T07:35:48.000Z"
+    },
+    {
+      "id": "627e93f3158e",
+      "opener": "I was reading about how European R&D labs are really tightening up their supply chains for high-precision analytical testing gear.",
+      "followUpQuestion": "Do you usually run into bottlenecks when trying to source specialized tech equipment like that?",
+      "whyItMatters": "It highlights the ongoing global supply chain challenges in advanced scientific research.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "technology",
+        "laboratory",
+        "supply chain"
+      ],
+      "keywords": [
+        "chromatography",
+        "lab equipment",
+        "eu research",
+        "analytical testing",
+        "supply chain",
+        "r&d"
+      ],
+      "sourceName": "Menafn",
+      "sourceUrl": "https://menafn.com/1112164562/How-To-Source-Reliable-Chromatography-Consumables-For-High-Precision-Analytical-Testing-In-EU-RD-Labs-AFINE",
+      "publishedAt": "2026-12-25T07:35:30.000Z"
+    },
+    {
+      "id": "3e41607dec69",
+      "opener": "Have you seen the buzz around that new romantic movie 'Irandu Vaanam' yet?",
+      "followUpQuestion": "Do you usually trust early social media hype before checking out a film?",
+      "whyItMatters": "It captures the excitement around the first major breakout romantic film of the year.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "movies",
+        "romance"
+      ],
+      "keywords": [
+        "vishnu vishal",
+        "mamitha baiju",
+        "irandu vaanam",
+        "film",
+        "romance",
+        "cinema"
+      ],
+      "sourceName": "The Times Of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-twitter-review-fans-call-vishnu-vishal-and-mamitha-baijus-romantic-drama-the-best-film-of-2026/articleshow/137035088.cms",
+      "publishedAt": "2026-12-25T07:35:15.000Z"
+    },
+    {
+      "id": "01fcf54fa287",
+      "opener": "Did you see that hilarious broadcast glitch on Prime Video where the NFL standings graphic completely went off the rails?",
+      "followUpQuestion": "If you were producing a live sports broadcast, how would you handle a major on-air graphics fail like that?",
+      "whyItMatters": "Live television mishaps always spark great humor and fan reactions on social media.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "football",
+        "broadcasting"
+      ],
+      "keywords": [
+        "nfl",
+        "prime video",
+        "graphics",
+        "broadcast",
+        "glitch",
+        "sports",
+        "texans",
+        "eagles"
+      ],
+      "sourceName": "Yahoo! News",
+      "sourceUrl": "https://sports.yahoo.com/nfl/articles/not-heard-al-michaels-makes-073511979.html",
+      "publishedAt": "2026-12-25T07:35:11.000Z"
+    },
+    {
+      "id": "318b394404b6",
+      "opener": "Did you see India's bowling coach is high on Shafali Verma's leadership skills going into the South Africa T20Is?",
+      "followUpQuestion": "Do you think she has what it takes to be a full-time captain for the national team?",
+      "whyItMatters": "It highlights the shifting dynamics and rising young talent in women's international cricket.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "cricket",
+        "t20"
+      ],
+      "keywords": [
+        "cricket",
+        "shafali verma",
+        "india",
+        "south africa",
+        "t20",
+        "leadership",
+        "sports"
+      ],
+      "sourceName": "Telangana Today",
+      "sourceUrl": "https://telanganatoday.com/india-coach-salvi-praises-shafali-vermas-leadership-ahead-of-south-africa-t20is",
+      "publishedAt": "2026-12-25T07:35:04.000Z"
+    },
+    {
+      "id": "5439589ac59a",
+      "opener": "I was reading about how thinking about our own mortality actually changes what we strive for.",
+      "followUpQuestion": "Do you think being aware of how short life is makes you more ambitious or just makes you want to slow down?",
+      "whyItMatters": "It reframes how we balance daily stress with our long-term goals.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "psychology",
+        "lifestyle",
+        "philosophy"
+      ],
+      "keywords": [
+        "mortality",
+        "ambition",
+        "psychology",
+        "meaning",
+        "life",
+        "goals",
+        "reflection"
+      ],
+      "sourceName": "News9live",
+      "sourceUrl": "https://www.news9live.com/opinion-analysis/meaning-of-life-mortality-human-struggles-finding-purpose-3036573",
+      "publishedAt": "2026-12-25T07:34:00.000Z"
+    },
+    {
+      "id": "b8495727e2c9",
+      "opener": "I was just reading that industrial production in Central Asia hit over 850 billion soms recently.",
+      "followUpQuestion": "Do you think smaller manufacturing businesses are driving that growth, or mostly the heavy industries?",
+      "whyItMatters": "It highlights regional economic momentum and manufacturing trends.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "economy",
+        "industry",
+        "central asia"
+      ],
+      "keywords": [
+        "industrial output",
+        "kazakhstan",
+        "kyrgyzstan",
+        "manufacturing",
+        "economy",
+        "soms",
+        "production"
+      ],
+      "sourceName": "Akipress",
+      "sourceUrl": "https://akipress.com/news:938635",
+      "publishedAt": "2026-12-25T07:32:57.000Z"
+    },
+    {
+      "id": "d5f857f11f2a",
+      "opener": "Did you know our modern smartphone batteries trace back to a weird 18th-century feud over twitching frog legs?",
+      "followUpQuestion": "Do you think rivalry between scientists usually helps or hurts major discoveries?",
+      "whyItMatters": "It connects a bizarre historical anecdote to the technology we rely on every single day.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "history",
+        "technology"
+      ],
+      "keywords": [
+        "frog legs",
+        "smartphone battery",
+        "luigi galvani",
+        "alessandro volta",
+        "electricity",
+        "scientific dispute"
+      ],
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/science/what-do-frog-legs-have-to-do-with-your-smartphone-battery-a-centuries-old-scientific-dispute-holds-the-answer/articleshow/137038774.cms",
+      "publishedAt": "2026-12-25T07:32:40.000Z"
+    }
+  ]
+}
