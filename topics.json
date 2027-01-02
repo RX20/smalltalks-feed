@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T19:19:12.728Z",
+  "topics": [
+    {
+      "id": "4a343fc28252",
+      "opener": "Looks like New York is finally getting some proper snow tomorrow.",
+      "followUpQuestion": "Are you a fan of snowy days or do you prefer to stay inside when it hits?",
+      "whyItMatters": "Weather changes like this always shake up the daily commute and weekend plans.",
+      "mode": "both",
+      "categoryTags": [
+        "weather",
+        "new york"
+      ],
+      "keywords": [
+        "snow",
+        "winter",
+        "forecast",
+        "cold",
+        "new york",
+        "temperature"
+      ],
+      "sourceName": "Open-Meteo",
+      "sourceUrl": "https://open-meteo.com/",
+      "publishedAt": "2027-01-02T19:14:46.223Z"
+    },
+    {
+      "id": "66624abe3f30",
+      "opener": "Did you see that former politician pushing for UN experts to step into the reopened investigation of Teoh Beng Hock's death?",
+      "followUpQuestion": "Do you think international pressure actually helps push local cold cases forward?",
+      "whyItMatters": "It highlights ongoing demands for accountability in a high-profile historical case that has spanned over a decade.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "law",
+        "politics",
+        "malaysia",
+        "investigation"
+      ],
+      "keywords": [
+        "teoh beng hock",
+        "un experts",
+        "investigation",
+        "murder",
+        "human rights",
+        "politics",
+        "malaysia"
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/ex-mp-wants-un-experts-to-join-fresh-probe-into-teoh-beng-hock-s-death",
+      "publishedAt": "2027-01-02T07:14:00.000Z"
+    },
+    {
+      "id": "7e804ec80495",
+      "opener": "Did you see those crazy numbers from Ukraine's air defense? They apparently took down over ninety drones in just one night.",
+      "followUpQuestion": "How do you think defense tech is going to keep evolving as drone swarms get faster?",
+      "whyItMatters": "It highlights the rapid escalation and technological shifts happening in modern aerial warfare.",
+      "mode": "work",
+      "categoryTags": [
+        "viral",
+        "defense",
+        "technology",
+        "world news"
+      ],
+      "keywords": [
+        "drones",
+        "ukraine",
+        "russia",
+        "air defense",
+        "warfare",
+        "technology"
+      ],
+      "sourceName": "Ukrinform",
+      "sourceUrl": "https://www.ukrinform.net/rubric-ato/4201089-air-defense-neutralizes-92-drones-used-by-russia-to-attack-ukraine-overnight.html",
+      "publishedAt": "2027-01-02T07:14:00.000Z"
+    },
+    {
+      "id": "e0c206414ed8",
+      "opener": "Did you see that the US actually carried out strikes in Havana over alleged drones?",
+      "followUpQuestion": "Do you think targeting those military sites was necessary, or just a pointless escalation?",
+      "whyItMatters": "It marks a major and unexpected escalation in US-Cuba relations that could have massive geopolitical fallout.",
+      "mode": "both",
+      "categoryTags": [
+        "viral",
+        "geopolitics",
+        "us-cuba",
+        "military strikes"
+      ],
+      "keywords": [
+        "havana",
+        "cuba",
+        "military",
+        "drones",
+        "strikes",
+        "white house",
+        "national security"
+      ],
+      "sourceName": "Headtopics",
+      "sourceUrl": "https://us.headtopics.com/news/us-strikes-havana-military-sites-dismissing-cuba-as-a-91195275",
+      "publishedAt": "2027-01-02T07:14:00.000Z"
+    },
+    {
+      "id": "830cc6cc7c6b",
+      "opener": "Did you see Travis Head turned down the IPL to chase a massive fifteen million dollar deal in the Pakistan Super League?",
+      "followUpQuestion": "Would you walk away from a guaranteed contract like that for a different league?",
+      "whyItMatters": "It highlights the massive financial shifts happening in global cricket franchises.",
+      "mode": "social",
+      "categoryTags": [
+        "business",
+        "cricket",
+        "sports business",
+        "ipl"
+      ],
+      "keywords": [
+        "travis head",
+        "psl",
+        "ipl",
+        "cricket contract",
+        "multan sultans",
+        "sports money"
+      ],
+      "sourceName": "Circleofcricket",
+      "sourceUrl": "https://circleofcricket.com/category/Latest_news/107406/watch-hugely-exciting-opportunity-travis-head-addresses-lucrative-multi-year-psl-offer-after-opting-out-of-ipl-2027",
+      "publishedAt": "2027-01-02T07:13:58.000Z"
+    },
+    {
+      "id": "4688feba2f78",
+      "opener": "Did you see that GIFT City just launched a massive new bus network with almost three hundred daily trips?",
+      "followUpQuestion": "Do you think better transit will actually convince more people to ditch their cars for that commute?",
+      "whyItMatters": "It marks a major shift in urban mobility and regional connectivity for daily commuters.",
+      "mode": "work",
+      "categoryTags": [
+        "tech",
+        "transit",
+        "commuting",
+        "city life"
+      ],
+      "keywords": [
+        "gift city",
+        "gsrtc",
+        "buses",
+        "ahmedabad",
+        "gandhinagar",
+        "transport",
+        "commute"
+      ],
+      "sourceName": "The Indian Express",
+      "sourceUrl": "https://indianexpress.com/article/cities/ahmedabad/gift-connect-launched-31-gsrtc-buses-across-nine-routes-294-daily-trips-11030488/",
+      "publishedAt": "2027-01-02T07:13:58.000Z"
+    },
+    {
+      "id": "9ff687a852cd",
+      "opener": "Funke Akindele just made Nollywood history by dropping four billion-naira blockbusters back-to-back.",
+      "followUpQuestion": "Have you seen any of her record-breaking movies yet?",
+      "whyItMatters": "It highlights the massive commercial boom and growing global influence of Nigerian cinema.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "nollywood",
+        "movies",
+        "box office"
+      ],
+      "keywords": [
+        "funke akindele",
+        "nollywood",
+        "film",
+        "box office",
+        "nigerian cinema",
+        "movies",
+        "blockbuster"
+      ],
+      "sourceName": "Bellanaija",
+      "sourceUrl": "https://www.bellanaija.com/2027/01/funke-akindele-becomes-first-nollywood-filmmaker-with-four-consecutive-%E2%82%A61-billion-films/",
+      "publishedAt": "2027-01-02T07:13:52.000Z"
+    },
+    {
+      "id": "6aa144d12637",
+      "opener": "I just saw that some massive Kannada sci-fi and action flicks are already getting hyped for 2027.",
+      "followUpQuestion": "Are you the type to plan out your movie watchlist years in advance, or do you just wait and see what's good?",
+      "whyItMatters": "It highlights how far in advance major film industries are building hype for their biggest cinematic releases.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "movies",
+        "kannada cinema"
+      ],
+      "keywords": [
+        "movies",
+        "cinema",
+        "kannada",
+        "sandalwood",
+        "releases",
+        "entertainment"
+      ],
+      "sourceName": "Deccan Herald",
+      "sourceUrl": "https://www.deccanherald.com/entertainment/operation-666-to-billa-ranga-baadshah-most-anticipated-kannada-movies-of-2027-4275155",
+      "publishedAt": "2027-01-02T07:13:52.000Z"
+    },
+    {
+      "id": "7f4d36a61f60",
+      "opener": "Did you see the news about the fresh joint strikes in Iran this weekend?",
+      "followUpQuestion": "How do you think this is going to affect global markets and oil prices this week?",
+      "whyItMatters": "It marks a major escalation in a conflict that directly impacts the global economy and international security.",
+      "mode": "work",
+      "categoryTags": [
+        "viral",
+        "geopolitics",
+        "world news",
+        "economy"
+      ],
+      "keywords": [
+        "us",
+        "israel",
+        "iran",
+        "strikes",
+        "military",
+        "nuclear",
+        "economy",
+        "conflict"
+      ],
+      "sourceName": "Africanews",
+      "sourceUrl": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+      "publishedAt": "2027-01-02T07:13:50.000Z"
+    },
+    {
+      "id": "db568fb5c819",
+      "opener": "Crazy to hear analysts saying Lamar Jackson's body is already breaking down in Baltimore.",
+      "followUpQuestion": "Do you think the Ravens need to completely overhaul their offense to protect him?",
+      "whyItMatters": "It touches on the harsh physical reality of modern dual-threat quarterbacks and the future of a major NFL franchise.",
+      "mode": "social",
+      "categoryTags": [
+        "sports",
+        "nfl",
+        "football"
+      ],
+      "keywords": [
+        "lamar jackson",
+        "ravens",
+        "baltimore",
+        "nfl",
+        "injury",
+        "quarterback",
+        "football"
+      ],
+      "sourceName": "Yahoo! News",
+      "sourceUrl": "https://sports.yahoo.com/nfl/articles/body-breaking-down-maybe-needs-071349293.html",
+      "publishedAt": "2027-01-02T07:13:49.000Z"
+    },
+    {
+      "id": "eb62c39d8119",
+      "opener": "Did you see that India and the EU just locked in that trade deal? Now everyone is scrambling to figure out the new investment rules.",
+      "followUpQuestion": "Do you think foreign companies are going to find it easier or harder to navigate the local regulations over there now?",
+      "whyItMatters": "It signals major shifts in international trade policy and cross-border investment strategies.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "trade",
+        "india",
+        "economy"
+      ],
+      "keywords": [
+        "trade agreement",
+        "india",
+        "eu",
+        "investment pact",
+        "foreign investors",
+        "regulations",
+        "economy"
+      ],
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/after-india-eu-fta-signing-focus-shifts-to-investment-pact-and-rules-for-investors/articleshow/137242024.cms",
+      "publishedAt": "2027-01-02T07:13:42.000Z"
+    },
+    {
+      "id": "5010af06cadf",
+      "opener": "Did you see that India just handed out over 70,000 government appointment letters in a single drive?",
+      "followUpQuestion": "Do you think large-scale recruitment fairs are an effective way to tackle youth unemployment?",
+      "whyItMatters": "It highlights major public sector hiring drives and government employment incentives.",
+      "mode": "work",
+      "categoryTags": [
+        "business",
+        "employment",
+        "government",
+        "india"
+      ],
+      "keywords": [
+        "appointment letters",
+        "rozgar mela",
+        "employment incentives",
+        "modi",
+        "recruitment",
+        "jobs"
+      ],
+      "sourceName": "Sambad English",
+      "sourceUrl": "https://sambadenglish.com/national-international-news/india/pm-modi-distributes-over-71000-appointment-letters-at-21st-rozgar-mela-releases-rs-3900-crore-employment-incentives-12978799",
+      "publishedAt": "2027-01-02T07:13:34.000Z"
+    },
+    {
+      "id": "821ce8a12098",
+      "opener": "Did you see that food vendors are warning prices might go up now that the styrofoam ban has kicked in?",
+      "followUpQuestion": "Do you think we'll start seeing smaller portions at our favorite lunch spots?",
+      "whyItMatters": "It highlights the direct financial impact of new environmental policies on daily consumer habits and local businesses.",
+      "mode": "both",
+      "categoryTags": [
+        "business",
+        "environment",
+        "food"
+      ],
+      "keywords": [
+        "styrofoam",
+        "ban",
+        "food vendors",
+        "prices",
+        "packaging",
+        "economy"
+      ],
+      "sourceName": "Citinewsroom - Comprehensive News In Ghana",
+      "sourceUrl": "https://www.citinewsroom.com/2027/01/styrofoam-ban-food-vendors-warn-of-higher-prices-smaller-portions/",
+      "publishedAt": "2027-01-02T07:13:33.000Z"
+    },
+    {
+      "id": "f7eeb747e6af",
+      "opener": "Did you see Kris Dunn got slapped with a one-game suspension for that shove on Rudy Gobert?",
+      "followUpQuestion": "Do you think a one-game ban is enough for that kind of face shove, or should the league have cracked down harder?",
+      "whyItMatters": "On-court altercations always spark great debates about player discipline and sportsmanship.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "basketball",
+        "nba"
+      ],
+      "keywords": [
+        "kris dunn",
+        "rudy gobert",
+        "suspension",
+        "nba",
+        "basketball",
+        "fight",
+        "foul"
+      ],
+      "sourceName": "Realgm",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/289186/Kris-Dunn-Suspended-1-Game-For-Forcibly-Shoving-Rudy-Gobert",
+      "publishedAt": "2027-01-02T07:13:29.000Z"
+    },
+    {
+      "id": "d6c83f8da1ff",
+      "opener": "I was reading about how choosing the right crop hybrid can completely change a farm's profit margins, which sounds like such a high-stakes guessing game.",
+      "followUpQuestion": "How do you usually figure out which varieties to stick with when there are so many options on the market?",
+      "whyItMatters": "It touches on the tricky balance between data and intuition in modern agriculture.",
+      "mode": "work",
+      "categoryTags": [
+        "science",
+        "agriculture",
+        "farming",
+        "business"
+      ],
+      "keywords": [
+        "farming",
+        "agriculture",
+        "crops",
+        "hybrid",
+        "profitability",
+        "selection",
+        "research"
+      ],
+      "sourceName": "No-till Farmer",
+      "sourceUrl": "https://www.no-tillfarmer.com/articles/411-onfarm-research-aids-hybrid-variety-selection",
+      "publishedAt": "2027-01-02T07:13:18.000Z"
+    },
+    {
+      "id": "24494db24170",
+      "opener": "Did you see that the head of the boxing federation is pushing back hard against the sports ministry suspension?",
+      "followUpQuestion": "Do you think government bodies should step in like that, or is it better to let sports associations handle things themselves?",
+      "whyItMatters": "It highlights the ongoing tension between sports administration and government oversight in India.",
+      "mode": "both",
+      "categoryTags": [
+        "sports",
+        "boxing",
+        "sports administration",
+        "india sports"
+      ],
+      "keywords": [
+        "boxing",
+        "sports ministry",
+        "suspension",
+        "ajay singh",
+        "bfi",
+        "athletes"
+      ],
+      "sourceName": "Mykhel",
+      "sourceUrl": "https://www.mykhel.com/more-sports/bfi-president-ajay-singh-reacts-to-suspension-vows-to-protect-indian-boxing-463687.html",
+      "publishedAt": "2027-01-02T07:13:16.000Z"
+    },
+    {
+      "id": "baed8b153f6b",
+      "opener": "I just saw a roundup of the best good-news stories from the West Midlands, and it made me want to look back at the highlights.",
+      "followUpQuestion": "What is one fun local event or positive story you remember happening around here lately?",
+      "whyItMatters": "It shifts the conversation away from heavy news and focuses on shared local joy.",
+      "mode": "both",
+      "categoryTags": [
+        "entertainment",
+        "local news",
+        "positivity",
+        "community"
+      ],
+      "keywords": [
+        "west midlands",
+        "good news",
+        "birmingham",
+        "local stories",
+        "positivity",
+        "community highlights"
+      ],
+      "sourceName": "Google News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jbmlzVU50d004TzJjZzlQX3pycjlVS1F5YmlvU1N6dEtkbElWWGQxWUtGTlFrQTJnTTNibmc4U0t2OWhMU2QwLXVhUU5JMUtOa0Y0c1F4OHBxQjg?oc=5",
+      "publishedAt": "2027-01-02T07:13:12.000Z"
+    },
+    {
+      "id": "32c082409e43",
+      "opener": "Did you see Lightnin’ Wells is officially playing Merlefest 2027?",
+      "followUpQuestion": "Who are a few acts you would love to catch live if you went?",
+      "whyItMatters": "It marks a hopeful and exciting look ahead for traditional music fans after a tough year of losing legends.",
+      "mode": "social",
+      "categoryTags": [
+        "entertainment",
+        "music",
+        "festivals"
+      ],
+      "keywords": [
+        "lightnin wells",
+        "merlefest",
+        "music festival",
+        "concerts",
+        "bluegrass",
+        "live music",
+        "entertainment"
+      ],
+      "sourceName": "Reflector",
+      "sourceUrl": "https://www.reflector.com/features/columnists/lightnin-wells-joins-merlefest-2027-lineup/article_72c0c5d4-41a4-41dd-9a86-a535d30081a4.html",
+      "publishedAt": "2027-01-02T07:13:00.000Z"
+    },
+    {
+      "id": "eae328f90b8c",
+      "opener": "Have you seen pictures of that massive new Bharat Vandana Park in Delhi with all the miniature monuments?",
+      "followUpQuestion": "If you could shrink any famous landmark down to visit in a local park, which one would you want built near you?",
+      "whyItMatters": "It showcases how urban planning is blending architecture, history, and recreation on a massive scale.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "travel",
+        "architecture",
+        "parks"
+      ],
+      "keywords": [
+        "delhi",
+        "park",
+        "monuments",
+        "architecture",
+        "travel",
+        "urban planning"
+      ],
+      "sourceName": "Bhaskarlive",
+      "sourceUrl": "https://bhaskarlive.in/others/hm-amit-shah-inaugurates-bharat-vandana-park-housing-replicas-of-36-historical-monuments-2186432",
+      "publishedAt": "2027-01-02T07:12:29.000Z"
+    },
+    {
+      "id": "d6a68abf7a66",
+      "opener": "Did you see that flights out of Dubai got delayed because the UAE had to partially close its airspace?",
+      "followUpQuestion": "Do you think travel disruptions in the Middle East are going to impact global supply chains soon?",
+      "whyItMatters": "It highlights how quickly regional geopolitical tensions can spill over into major international travel hubs.",
+      "mode": "both",
+      "categoryTags": [
+        "tech",
+        "travel",
+        "geopolitics",
+        "aviation"
+      ],
+      "keywords": [
+        "uae",
+        "dubai",
+        "airspace",
+        "flights",
+        "iran",
+        "travel",
+        "delays",
+        "tensions"
+      ],
+      "sourceName": "Biztoc",
+      "sourceUrl": "https://biztoc.com/x/800a82a72b5a667b",
+      "publishedAt": "2027-01-02T07:12:17.000Z"
+    },
+    {
+      "id": "3a783d3ae963",
+      "opener": "I read about this guy whose mind-bending visual memories started when he was just nine years old.",
+      "followUpQuestion": "Have you ever experienced a weird memory or perception from childhood that you couldn't quite explain?",
+      "whyItMatters": "It touches on the fascinating ways our brains process early memories and sensory experiences.",
+      "mode": "social",
+      "categoryTags": [
+        "science",
+        "psychology",
+        "memory"
+      ],
+      "keywords": [
+        "memories",
+        "childhood",
+        "visual",
+        "brain",
+        "perception",
+        "psychology"
+      ],
+      "sourceName": "Inland Valley Daily Bulletin",
+      "sourceUrl": "https://www.dailybulletin.com/2027/01/02/the-images-began-when-he-was-9-he-had-no-idea-why-they-felt-wrong/",
+      "publishedAt": "2027-01-02T07:10:48.000Z"
+    },
+    {
+      "id": "1ae8c99089bf",
+      "opener": "Did you know Isaac Asimov used to type out massive sci-fi novels every single day like it was a standard 9-to-5 job?",
+      "followUpQuestion": "Could you ever maintain that kind of strict daily writing routine for your own projects?",
+      "whyItMatters": "It offers a fascinating look at the immense discipline behind some of the most influential science fiction ever written.",
+      "mode": "both",
+      "categoryTags": [
+        "science",
+        "books",
+        "writing",
+        "science fiction"
+      ],
+      "keywords": [
+        "isaac asimov",
+        "science fiction",
+        "writing habits",
+        "books",
+        "foundation",
+        "i robot",
+        "authors"
+      ],
+      "sourceName": "Mathrubhumi English",
+      "sourceUrl": "https://english.mathrubhumi.com/features/books/isaac-asimov-birth-anniversary-life-books-literary-legacy-cj5394h7",
+      "publishedAt": "2027-01-02T07:10:28.000Z"
+    }
+  ]
+}
